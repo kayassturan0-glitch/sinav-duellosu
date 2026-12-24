@@ -1,1 +1,17 @@
-
+{
+  "name": "sinav-duellosu",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api.php", "/api", "/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sinav-duellosu-db",
+      "database_id": "b7872ad1-dbc0-4af3-b087-9bbc0d2190c8"
+    }
+  ]
+}
